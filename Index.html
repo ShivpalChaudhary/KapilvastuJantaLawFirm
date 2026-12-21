@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kapilvastu Janta Law Firm | Legal Services</title>
+
+<meta name="description"
+content="Kapilvastu Janta Law Firm - Professional legal services, consultation and representation in Nepal.">
+
+<style>
+/* =====================================================
+   KAPILVASTU JANTA LAW FIRM
+   SINGLE FILE WEBSITE
+   ===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --navy:#071b33;
+    --navy2:#0d2948;
+    --gold:#c9a227;
+    --gold2:#e0bd4d;
+    --white:#ffffff;
+    --light:#f5f7fa;
+    --text:#263238;
+    --muted:#697586;
+    --border:#e4e7eb;
+}
+
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    color:var(--text);
+    background:#fff;
+    line-height:1.6;
+}
+
+/* ---------- TOP BAR ---------- */
+
+.topbar{
+    background:#041426;
+    color:#dce5ef;
+    padding:8px 6%;
+    font-size:13px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.topbar a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:18px;
+}
+
+/* ---------- NAVBAR ---------- */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(7,27,51,.97);
+    box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+
+.navbar{
+    max-width:1250px;
+    margin:auto;
+    padding:13px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* LOGO */
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:#fff;
+}
+
+.logo-symbol{
+    width:52px;
+    height:52px;
+    border:2px solid var(--gold);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    color:var(--gold);
+    font-size:24px;
+    font-weight:bold;
+}
+
+.logo-symbol::before{
+    content:"⚖";
+    transform:translateY(-1px);
+}
+
+.logo-text strong{
+    display:block;
+    font-size:17px;
+    letter-spacing:.3px;
+}
+
+.logo-text small{
+    color:var(--gold2);
+    font-size:10px;
+    letter-spacing:2px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:28px;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--gold2);
+}
+
+.nav-btn{
+    background:var(--gold);
+    color:#071b33 !important;
+    padding:10px 17px;
+    border-radius:4px;
+    font-weight:700 !important;
+}
+
+.menu-btn{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* ---------- HERO ---------- */
+
+.hero{
+    min-height:90vh;
+    background:
+        linear-gradient(rgba(4,20,38,.88),rgba(4,20,38,.94)),
+        radial-gradient(circle at 70% 40%, #234d73, #071b33 55%);
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    border:1px solid rgba(201,162,39,.2);
+    border-radius:50%;
+    right:-150px;
+    top:-100px;
+}
+
+.hero-content{
+    width:90%;
+    max-width:1250px;
+    margin:auto;
+    position:relative;
+    z-index:2;
+}
+
+.hero-content small{
+    color:var(--gold2);
+    letter-spacing:3px;
+    font-weight:600;
+}
+
+.hero h1{
+    color:white;
+    font-family:Georgia,serif;
+    font-size:clamp(40px,6vw,72px);
+    line-height:1.05;
+    margin:18px 0;
+    max-width:800px;
+}
+
+.hero h1 span{
+    color:var(--gold2);
+}
+
+.hero p{
+    color:#d4dce5;
+    max-width:650px;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-block;
+    padding:13px 24px;
+    border-radius:4px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+    border:1px solid transparent;
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:#071b33;
+}
+
+.btn-gold:hover{
+    background:var(--gold2);
+    transform:translateY(-2px);
+}
+
+.btn-outline{
+    border-color:#d4dce5;
+    color:white;
+}
+
+.btn-outline:hover{
+    border-color:var(--gold);
+    color:var(--gold2);
+}
+
+/* ---------- GENERAL ---------- */
+
+section{
+    padding:85px 6%;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-heading span{
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.section-heading h2{
+    font-family:Georgia,serif;
+    color:var(--navy);
+    font-size:38px;
+    margin:8px 0 12px;
+}
+
+.section-heading p{
+    max-width:650px;
+    margin:auto;
+    color:var(--muted);
+}
+
+/* ---------- ABOUT ---------- */
+
+.about{
+    background:white;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-image{
+    min-height:430px;
+    background:
+        linear-gradient(135deg,rgba(7,27,51,.92),rgba(13,41,72,.85));
+    border-radius:6px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.about-image::before{
+    ontent:"⚖";
+    font-size:180px;
+    color:rgba(201,162,39,.15);
+}
+
+.about-card{
+    position:absolute;
+    bottom:25px;
+    left:25px;
+    right:25px;
+    background:white;
+    padding:18px;
+    border-left:4px solid var(--gold);
+}
+
+.about-card strong{
+    color:var(--navy);
+}
+
+.about-content h3{
+    color:var(--navy);
+    font-family:Georgia,serif;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.about-content p{
+    color:var(--muted);
+    margin-bottom:18px;
+}
+
+.check{
+    list-style:none;
+}
+
+.check li{
+    margin:10px 0;
+    color:#374151;
+}
+
+.check li::before{
+    content:"✓";
+    color:var(--gold);
+    font-weight:bold;
+    margin-right:10px;
+}
+
+/* ---------- SERVICES ---------- */
+
+.services{
+    background:var(--light);
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.service-card{
+    background:white;
+    padding:32px 25px;
+    border:1px solid var(--border);
+    transition:.3s;
+    border-radius:5px;
+}
+
+.service-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 15px 35px rgba(7,27,51,.1);
+    border-color:#d7c16d;
+}
+
+.service-icon{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#f8f1d8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--gold);
+    font-size:25px;
+    margin-bottom:18px;
+}
+
+.service-card h3{
+    color:var(--navy);
+    margin-bottom:10px;
+}
+
+.service-card p{
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* ---------- WHY US ---------- */
+
+.why{
+    background:var(--navy);
+    color:white;
+}
+
+.why .section-heading h2{
+    color:white;
+}
+
+.why .section-heading p{
+    color:#c7d1dc;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.why-card{
+    text-align:center;
+    padding:28px 15px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:5px;
+}
+
+.why-number{
+    color:var(--gold2);
+    font-size:35px;
+    font-weight:bold;
+}
+
+.why-card h3{
+    margin:8px 0;
+}
+
+.why-card p{
+    color:#b9c5d1;
+    font-size:14px;
+}
+
+/* ---------- PRACTICE ---------- */
+
+.practice{
+    background:white;
+}
+
+.practice-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px;
+}
+
+.practice-item{
+    border:1px solid var(--border);
+    padding:22px;
+    display:flex;
+    gap:18px;
+    align-items:center;
+    border-radius:4px;
+    transition:.3s;
+}
+
+.practice-item:hover{
+    border-color:var(--gold);
+    background:#fffdf7;
+}
+
+.practice-icon{
+    font-size:27px;
+}
+
+.practice-item h3{
+    color:var(--navy);
+    font-size:18px;
+}
+
+.practice-item p{
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* ---------- TEAM ---------- */
+
+.team{
+    background:var(--light);
+}
+
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    max-width:900px;
+    margin:auto;
+}
+
+.team-card{
+    background:white;
+    padding:30px;
+    display:flex;
+    gap:20px;
+    align-items:center;
+    border:1px solid var(--border);
+}
+
+.team-photo{
+    min-width:90px;
+    height:90px;
+    border-radius:50%;
+    background:var(--navy);
+    color:var(--gold);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:35px;
+}
+
+.team-card h3{
+    color:var(--navy);
+    margin-bottom:4px;
+}
+
+.team-card span{
+    color:var(--gold);
+    font-size:13px;
+    font-weight:bold;
+}
+
+.team-card p{
+    color:var(--muted);
+    font-size:13px;
+    margin-top:7px;
+}
+
+/* ---------- CTA ---------- */
+
+.cta{
+    background:
+        linear-gradient(rgba(7,27,51,.95),rgba(7,27,51,.95)),
+        linear-gradient(45deg,#071b33,#183e63);
+    text-align:center;
+    color:white;
+}
+
+.cta h2{
+    font-family:Georgia,serif;
+    font-size:40px;
+    margin-bottom:12px;
+}
+
+.cta p{
+    color:#cbd5df;
+    max-width:650px;
+    margin:0 auto 25px;
+}
+
+/* ---------- CONTACT ---------- */
+
+.contact{
+    background:white;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:50px;
+}
+
+.contact-info h3{
+    color:var(--navy);
+    font-family:Georgia,serif;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.contact-box{
+    display:flex;
+    gap:15px;
+    margin:20px 0;
+}
+
+.contact-icon{
+    color:var(--gold);
+    font-size:23px;
+}
+
+.contact-box strong{
+    color:var(--navy);
+}
+
+.contact-box p{
+    color:var(--muted);
+}
+
+.contact-form{
+    background:var(--light);
+    padding:30px;
+    border-radius:5px;
+}
+
+.form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+input,textarea,select{
+    width:100%;
+    padding:13px;
+    margin-bottom:15px;
+    border:1px solid #d9dee5;
+    border-radius:3px;
+    font-family:inherit;
+    outline:none;
+}
+
+input:focus,textarea:focus,select:focus{
+    border-color:var(--gold);
+}
+
+textarea{
+    min-height:130px;
+    resize:vertical;
+}
+
+.submit-btn{
+    width:100%;
+    padding:14px;
+    background:var(--navy);
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:3px;
+}
+
+.submit-btn:hover{
+    background:var(--gold);
+    color:var(--navy);
+}
+
+/* ---------- FOOTER ---------- */
+
+footer{
+    background:#041426;
+    color:#aebbc9;
+    padding:50px 6% 20px;
+}
+
+.footer-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+}
+
+footer h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+footer h4{
+    color:var(--gold2);
+    margin-bottom:15px;
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    margin:8px 0;
+}
+
+footer a{
+    color:#aebbc9;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:var(--gold2);
+}
+
+.copyright{
+    max-width:1200px;
+    margin:35px auto 0;
+    padding-top:18px;
+    border-top:1px solid rgba(255,255,255,.1);
+    text-align:center;
+    font-size:13px;
+}
+
+/* ---------- FLOATING BUTTONS ---------- */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    text-decoration:none;
+    z-index:999;
+    box-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+.call-btn{
+    position:fixed;
+    left:20px;
+    bottom:20px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:var(--gold);
+    color:var(--navy);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+    text-decoration:none;
+    z-index:999;
+    box-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width:900px){
+
+    .nav-links{
+        position:absolute;
+        top:78px;
+        left:0;
+        width:100%;
+        background:var(--navy);
+        flex-direction:column;
+        gap:0;
+        display:none;
+        padding:10px 0 20px;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links li{
+        padding:12px 7%;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-btn{
+        display:inline-block;
+    }
+
+    .about-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .service-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .why-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    .topbar{
+        display:none;
+    }
+
+    section{
+        padding:65px 5%;
+    }
+
+    .hero{
+        min-height:82vh;
+    }
+
+    .hero h1{
+        font-size:43px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .section-heading h2{
+        font-size:31px;
+    }
+
+    .service-grid,
+    .practice-grid,
+    .team-grid,
+    .why-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-image{
+        min-height:300px;
+    }
+
+    .form-row{
+        grid-template-columns:1fr;
+        gap:0;
+    }
+
+    .logo-text strong{
+        font-size:24px;
+    }
+    
+    .logo-symbol{
+        width:44px;
+        height:44px;
+        font-size:20px;
+    }
+
+    .cta h2{
+        font-size:31px;
+    }
+}
+
+/* ---------- SIMPLE ANIMATION ---------- */
+
+.fade-up{
+    opacity:0;
+    transform:translateY(25px);
+    transition:opacity .7s ease, transform .7s ease;
+}
+
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div>Professional Legal Services • Nepal</div>
+
+    <div>
+        <a href="tel:+9779762744979">☎ +977-9762744979</a>
+        <a href="mailto:chaudharyshivpal02@gmail.com">
+            ✉ Email
+        </a>
+    </div>
+</div>
+
+
+<!-- NAVIGATION -->
+<header>
+
+<nav class="navbar">
+
+    <a href="#home" class="logo-area">
+
+        <div ><img class="logo-symbol" src="Logo.png" alt="logo"></div>
+
+        <div class="logo-text">
+            <strong>KAPILVASTU JANTA</strong>
+            <strong>LAW FIRM</strong>
+        </div>
+
+    </a>
+
+
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#services">Services</a></li>
+
+        <li><a href="#practice">Practice Areas</a></li>
+
+        <li><a href="#team">Our Team</a></li>
+
+        <li><a href="#contact" class="nav-btn">
+            Contact
+        </a></li>
+
+    </ul>
+
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content fade-up">
+
+    <small>JUSTICE • INTEGRITY • PROFESSIONALISM</small>
+
+    <h1>
+        Legal Solutions Built on
+        <span>Trust & Justice.</span>
+    </h1>
+
+    <p>
+        Kapilvastu Janta Law Firm provides professional legal
+        consultation, representation and legal assistance with
+        commitment to justice, integrity and the rule of law.
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="#contact" class="btn btn-gold">
+            Book a Consultation
+        </a>
+
+        <a href="#services" class="btn btn-outline">
+            Explore Our Services
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="container">
+
+<div class="section-heading fade-up">
+
+    <span>Who We Are</span>
+
+    <h2>About Our Firm</h2>
+
+    <p>
+        Dedicated to providing accessible and professional
+        legal services.
+    </p>
+
+</div>
+
+
+<div class="about-grid">
+
+    <div class="about-image fade-p">
+        <img class="about-image fade-up" src="cover.png" alt="">
+
+        <div class="abut-card">
+            
+
+           
+        </div>
+
+    </div>
+
+
+    <div class="about-content fade-up">
+
+        <h3>
+            Law With Purpose. Justice With Integrity.
+        </h3>
+
+        <p>
+            Kapilvastu Janta Law Firm is committed to providing
+            practical, professional and client-focused legal
+            services.
+        </p>
+
+        <p>
+            Our approach combines legal knowledge, careful
+            analysis and professional ethics to assist clients
+            in protecting and asserting their legal rights.
+        </p>
+
+        <ul class="check">
+
+            <li>Client-focused legal consultation</li>
+
+            <li>Professional legal representation</li>
+
+            <li>Confidentiality and ethical practice</li>
+
+            <li>Practical and strategic legal assistance</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+<div class="section-heading fade-up">
+
+    <span>What We Do</span>
+
+    <h2>Our Legal Services</h2>
+
+    <p>
+        Comprehensive legal assistance across different
+        areas of law.
+    </p>
+
+</div>
+
+
+<div class="service-grid">
+
+    <div class="service-card fade-up">
+
+        <div class="service-icon">⚖</div>
+
+        <h3>Civil Litigation</h3>
+
+        <p>
+            Legal consultation and representation in
+            civil disputes and proceedings.
+        </p>
+
+    </div>
+
+
+    <div class="service-card fade-up">
+
+        <div class="service-icon">⚔</div>
+
+        <h3>Criminal Law</h3>
+
+        <p>
+            Legal assistance and representation in
+            criminal matters and proceedings.
+        </p>
+
+    </div>
+
+
+    <div class="service-card fade-up">
+
+        <div class="service-icon">🏛</div>
+
+        <h3>Constitutional Law</h3>
+
+        <p>
+            Assistance concerning constitutional rights,
+            writs and public law matters.
+        </p>
+
+    </div>
+
+
+    <div class="service-card fade-up">
+
+        <div class="service-icon">📜</div>
+
+        <h3>Legal Drafting</h3>
+
+        <p>
+            Professional drafting of legal documents,
+            agreements, applications and notices.
+        </p>
+
+    </div>
+
+
+    <div class="service-card fade-up">
+
+        <div class="service-icon">🏠</div>
+
+        <h3>Property & Land Law</h3>
+
+        <p>
+            Assistance regarding property, land,
+            ownership and related legal disputes.
+        </p>
+
+    </div>
+
+
+    <div class="service-card fade-up">
+
+        <div class="service-icon">🤝</div>
+
+        <h3>Legal Consultation</h3>
+
+        <p>
+            Confidential legal consultation to understand
+            rights, risks and available legal remedies.
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- WHY US -->
+
+<section class="why">
+
+<div class="container">
+
+<div class="section-heading fade-up">
+
+    <span>Our Approach</span>
+
+    <h2>Why Choose Our Firm</h2>
+
+    <p>
+        Professional values guide every legal matter
+        entrusted to us.
+    </p>
+
+</div>
+
+
+<div class="why-grid">
+
+    <div class="why-card fade-up">
+        <div class="why-number">01</div>
+        <h3>Integrity</h3>
+        <p>
+            Professional and ethical approach
+            to every matter.
+        </p>
+    </div>
+
+
+    <div class="why-card fade-up">
+        <div class="why-number">02</div>
+        <h3>Experience</h3>
+        <p>
+            Practical understanding of legal
+            procedures and disputes.
+        </p>
+    </div>
+
+
+    <div class="why-card fade-up">
+        <div class="why-number">03</div>
+        <h3>Confidentiality</h3>
+        <p>
+            Respect for client privacy and
+            confidential information.
+        </p>
+    </div>
+
+
+    <div class="why-card fade-up">
+        <div class="why-number">04</div>
+        <h3>Accessibility</h3>
+        <p>
+            Clear communication and accessible
+            legal assistance.
+        </p>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRACTICE AREAS -->
+
+<section class="practice" id="practice">
+
+<div class="container">
+
+<div class="section-heading fade-up">
+
+    <span>Legal Practice</span>
+
+    <h2>Practice Areas</h2>
+
+</div>
+
+
+<div class="practice-grid">
+
+    <div class="practice-item fade-up">
+        <div class="practice-icon">⚖️</div>
+        <div>
+            <h3>Criminal Cases</h3>
+            <p>Criminal litigation and legal representation.</p>
+        </div>
+    </div>
+
+
+    <div class="practice-item fade-up">
+        <div class="practice-icon">🏛️</div>
+        <div>
+            <h3>Writ & Constitutional Matters</h3>
+            <p>Constitutional rights and public law matters.</p>
+        </div>
+    </div>
+
+
+    <div class="practice-item fade-up">
+        <div class="practice-icon">📄</div>
+        <div>
+            <h3>Legal Documentation</h3>
+            <p>Drafting, agreements, notices and applications.</p>
+        </div>
+    </div>
+
+
+    <div class="practice-item fade-up">
+        <div class="practice-icon">🏡</div>
+        <div>
+            <h3>Property Disputes</h3>
+            <p>Land, ownership and property-related matters.</p>
+        </div>
+    </div>
+
+
+    <div class="practice-item fade-up">
+        <div class="practice-icon">👨‍👩‍👧</div>
+        <div>
+            <h3>Family Law</h3>
+            <p>Family disputes and related legal proceedings.</p>
+        </div>
+    </div>
+
+
+    <div class="practice-item fade-up">
+        <div class="practice-icon">💼</div>
+        <div>
+            <h3>Corporate & Commercial Law</h3>
+            <p>Business, company and commercial legal matters.</p>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TEAM -->
+
+<section class="team" id="team">
+
+<div class="container">
+
+<div class="section-heading fade-up">
+
+    <span>Our Professionals</span>
+
+    <h2>Legal Team</h2>
+
+    <p>
+        Experienced legal professionals committed
+        to serving clients.
+    </p>
+
+</div>
+
+
+<div class="team-grid">
+
+    <div class="team-card fade-up">
+
+        <div >
+            <img class="team-photo" src="Shat.png" alt="">
+        </div>
+
+        <div>
+
+            <h3>
+                Advocate Shatrughan Prasad Chaudhary
+            </h3>
+
+            <span>
+                ADVOCATE
+            </span>
+
+            <p>
+                Legal practitioner with experience
+                in litigation and legal practice.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="team-card fade-up">
+
+        <div> 
+            <img class="team-photo" src="Shiv.jpg" alt="">
+            </div>
+
+        <div>
+
+            <h3>
+                SHIVPAL CHAUDHARY
+            </h3>
+
+            <span>
+                Legal Research & Support 
+            </span>
+
+            <p>
+                Research-oriented assistance and
+                legal documentation support.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+<div class="container fade-up">
+
+    <h2>
+        Need Legal Assistance?
+    </h2>
+
+    <p>
+        Discuss your legal matter with our team and
+        understand the available legal options.
+    </p>
+
+    <a href="#contact" class="btn btn-gold">
+        Request a Consultation
+    </a>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="section-heading fade-up">
+
+    <span>Get In Touch</span>
+
+    <h2>Contact Us</h2>
+
+    <p>
+        Contact our office for consultation and
+        legal assistance.
+    </p>
+
+</div>
+
+
+<div class="contact-grid">
+
+    <div class="contact-info fade-up">
+
+        <h3>
+            Kapilvastu Janta Law Firm
+        </h3>
+
+
+        <div class="contact-box">
+
+            <div class="contact-icon">📍</div>
+
+            <div>
+                <strong>Office</strong>
+                <p>
+                    Kapilvastu, Lumbini Province, Nepal
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="contact-icon">☎</div>
+
+            <div>
+                <strong>Phone</strong>
+                <p>
+                    +977-9762744979
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="contact-icon">✉</div>
+
+            <div>
+                <strong>Email</strong>
+                <p>
+                    chaudharyshivpal02@gmail.com
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="contact-icon">🕘</div>
+
+            <div>
+                <strong>Office Hours</strong>
+                <p>
+                    Sunday – Friday<br>
+                    09:00 AM – 5:00 PM
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="contact-form fade-up">
+
+        <form id="consultationForm">
+
+            <div class="form-row">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+            </div>
+
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+            >
+
+
+            <select id="matter" required>
+
+                <option value="">
+                    Select Legal Matter
+                </option>
+
+                <option>Criminal Law</option>
+
+                <option>Civil Litigation</option>
+
+                <option>Property / Land</option>
+
+                <option>Family Law</option>
+
+                <option>Corporate / Commercial</option>
+
+                <option>Constitutional / Writ</option>
+
+                <option>Legal Drafting</option>
+
+                <option>Other</option>
+
+            </select>
+
+
+            <textarea
+                id="message"
+                placeholder="Briefly describe your legal matter..."
+                required
+            ></textarea>
+
+
+            <button
+                type="submit"
+                class="submit-btn"
+            >
+                Submit Consultation Request
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+    <div>
+
+        <h3>
+            Kapilvastu Janta Law Firm
+        </h3>
+
+        <p>
+            Professional legal services based on
+            integrity, justice and commitment to clients.
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h4>Quick Links</h4>
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#services">Services</a></li>
+
+            <li><a href="#practice">Practice Areas</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </div>
+
+
+    <div>
+
+        <h4>Contact</h4>
+
+        <ul>
+
+            <li>Kapilvastu, Nepal</li>
+
+            <li>+977-9762744979</li>
+
+            <li>
+                chaudharyshivpal02@gmail.com
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+
+<div class="copyright">
+
+    © <span id="year"></span>
+    Kapilvastu Janta Law Firm.
+    All Rights Reserved.
+
+</div>
+
+</footer>
+
+
+<!-- FLOATING CONTACT BUTTONS -->
+
+<a
+    href="tel:+9779762744979"
+    class="call-btn"
+    title="Call"
+>
+    ☎
+</a>
+
+
+<a
+    href="https://wa.me/9779762744979"
+    class="whatsapp"
+    target="_blank"
+    title="WhatsApp"
+>
+    ☎
+</a>
+
+
+<script>
+
+/* ==========================================
+   JAVASCRIPT
+   ========================================== */
+
+
+/* MOBILE MENU */
+
+function toggleMenu(){
+
+    const menu = document.getElementById("navLinks");
+
+    menu.classList.toggle("active");
+
+}
+
+
+/* CLOSE MOBILE MENU AFTER CLICK */
+
+document.querySelectorAll(".nav-links a").forEach(function(link){
+
+    link.addEventListener("click", function(){
+
+        document
+        .getElementById("navLinks")
+        .classList.remove("active");
+
+    });
+
+});
+
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* SCROLL ANIMATION */
+
+const observer = new IntersectionObserver(
+
+    function(entries){
+
+        entries.forEach(function(entry){
+
+            if(entry.isIntersecting){
+
+                entry.target.classList.add("show");
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold:0.12
+    }
+
+);
+
+
+document.querySelectorAll(".fade-up").forEach(function(element){
+
+    observer.observe(element);
+
+});
+
+
+/* CONSULTATION FORM */
+
+document
+.getElementById("consultationForm")
+.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("name").value;
+
+    const phone =
+        document.getElementById("phone").value;
+
+    const matter =
+        document.getElementById("matter").value;
+
+    const message =
+        document.getElementById("message").value;
+
+
+    /*
+       IMPORTANT:
+       Replace this number with the firm's
+       real WhatsApp number.
+
+       Example:
+       9779812345678
+    */
+
+    const whatsappNumber =
+        "9779762744979";
+
+
+    const text =
+        "LEGAL CONSULTATION REQUEST%0A%0A" +
+
+        "Name: " +
+        encodeURIComponent(name) +
+
+        "%0APhone: " +
+        encodeURIComponent(phone) +
+
+        "%0AMatter: " +
+        encodeURIComponent(matter) +
+
+        "%0AMessage: " +
+        encodeURIComponent(message);
+
+
+    const whatsappURL =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        text;
+
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+
+});
+
+
+/* HEADER SHADOW */
+
+window.addEventListener("scroll", function(){
+
+    const header =
+        document.querySelector("header");
+
+    if(window.scrollY > 50){
+
+        header.style.boxShadow =
+            "0 5px 25px rgba(0,0,0,.25)";
+
+    }else{
+
+        header.style.boxShadow =
+            "0 4px 20px rgba(0,0,0,.15)";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
